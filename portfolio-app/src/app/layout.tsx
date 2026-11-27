@@ -59,10 +59,10 @@ export const metadata: Metadata = {
       "Portfolio of Kavipriya — Full Stack Developer building modern, scalable web applications with MERN, TypeScript, FastAPI, and AI.",
     images: [
       {
-        url: "/images/profile.jpg",
-        width: 1024,
-        height: 1024,
-        alt: "Kavipriya — Full Stack Developer",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Kavipriya Magalingam — Full Stack Developer",
       },
     ],
   },
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     title: "Kavipriya — Full Stack Developer | MERN, FastAPI & AI",
     description:
       "Portfolio of Kavipriya — Full Stack Developer building modern, scalable web applications with MERN, TypeScript, FastAPI, and AI.",
-    images: ["/images/profile.jpg"],
+    images: ["/og-image.png"],
   },
 };
 
