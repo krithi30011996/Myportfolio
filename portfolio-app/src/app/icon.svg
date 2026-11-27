@@ -10,13 +10,26 @@
       <stop offset="50%" stop-color="#2078CF" />
       <stop offset="100%" stop-color="#0E4EB2" />
     </linearGradient>
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="kGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" />
       <stop offset="60%" stop-color="#B8DBFF" />
       <stop offset="100%" stop-color="#60B4FF" />
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)" stroke="url(#ringGrad)" stroke-width="2.5" />
-  <text x="30" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="38" fill="url(#textGrad)">K</text>
-  <circle cx="48" cy="44" r="3.2" fill="#60B4FF" />
+  <!-- Pure vector italic serif K (works on every OS/server without system fonts) -->
+  <g fill="none" stroke="url(#kGrad)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main italic stem -->
+    <path d="M 24.5 17.5 L 18.5 46.5" stroke-width="4.4" />
+    <!-- Top & bottom serifs on stem -->
+    <path d="M 20 17.5 L 29 17.5" stroke-width="2.4" />
+    <path d="M 14 46.5 L 23 46.5" stroke-width="2.4" />
+    <!-- Upper diagonal arm -->
+    <path d="M 21.5 33.5 L 40 17.5" stroke-width="3.6" />
+    <path d="M 35.5 17.5 L 43 17.5" stroke-width="2.4" />
+    <!-- Lower diagonal leg -->
+    <path d="M 26.5 29.5 L 39 46.5" stroke-width="4.2" />
+    <path d="M 35 46.5 L 43 46.5" stroke-width="2.4" />
+  </g>
+  <circle cx="49" cy="45" r="3.2" fill="#60B4FF" />
 </svg>

@@ -1,15 +1,16 @@
 ﻿"use client";
-import { useState, useEffect } from "react";
+import { useSyncExternalStore } from "react";
 
 const navLinks = ["Home", "About", "Skills", "Projects", "Credentials", "Contact"];
 const navIds = ["home", "about", "skills", "projects", "experience", "contact"];
+const emptySubscribe = () => () => {};
 
 export default function Footer() {
-  const [year, setYear] = useState(2026);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+  const year = useSyncExternalStore(
+    emptySubscribe,
+    () => new Date().getFullYear(),
+    () => 2026
+  );
 
   const scrollTo = (id: string) => {
     const el = document.getElementById(id);

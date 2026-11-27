@@ -87,7 +87,7 @@ export default function AboutSection() {
             {QUALITIES.map(({ icon, title, desc }, i) => (
               <div key={title} className={`card-burg reveal reveal-delay-${i + 2}`} style={{ padding:"24px 20px" }}>
                 <div style={{ fontSize:"22px", marginBottom:"12px" }}>{icon}</div>
-                <h4 style={{ fontFamily:"var(--font-cormorant),Georgia,serif", fontSize:"16px", fontWeight:600, color:"var(--cream)", marginBottom:"8px", lineHeight:1.3 }}>{title}</h4>
+                <h3 style={{ fontFamily:"var(--font-cormorant),Georgia,serif", fontSize:"16px", fontWeight:600, color:"var(--cream)", marginBottom:"8px", lineHeight:1.3 }}>{title}</h3>
                 <p style={{ fontSize:"12.5px", color:"var(--text-muted)", lineHeight:1.65 }}>{desc}</p>
               </div>
             ))}

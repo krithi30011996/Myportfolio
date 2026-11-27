@@ -43,7 +43,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav style={{
+      <nav aria-label="Primary navigation" style={{
         position:"fixed", top:0, left:0, right:0, zIndex:50,
         background:navBg, borderBottom:`1px solid ${navBorder}`,
         backdropFilter: scrolled ? "blur(20px)" : "none",
@@ -119,7 +119,7 @@ export default function Navbar() {
               Resume ↓
             </a>
 
-            <button suppressHydrationWarning onClick={() => setMenuOpen(!menuOpen)} className="mobile-menu-btn"
+            <button suppressHydrationWarning onClick={() => setMenuOpen(!menuOpen)} className="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded={menuOpen}
               style={{ background:"none", border:"1px solid rgba(32,120,207,0.25)", cursor:"pointer", width:"40px", height:"40px", borderRadius:"8px", display:"none", alignItems:"center", justifyContent:"center", flexDirection:"column", gap:"5px", padding:"8px" }}
             >
               <span style={{ display:"block", width:"18px", height:"1.5px", background:"#E8F0FF", transition:"transform 0.3s, opacity 0.3s", transform: menuOpen ? "translateY(6.5px) rotate(45deg)" : "none" }} />

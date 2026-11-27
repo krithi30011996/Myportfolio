@@ -267,7 +267,11 @@ export default function HeroSection() {
               >
                 <img
                   src="/images/profile.jpg"
-                  alt="Kavipriya"
+                  alt="Kavipriya — Full Stack Developer portrait"
+                  width={380}
+                  height={380}
+                  fetchPriority="high"
+                  decoding="async"
                   style={{
                     width:"100%",
                     height:"100%",

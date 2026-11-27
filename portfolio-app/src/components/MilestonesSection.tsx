@@ -85,7 +85,6 @@ export default function MilestonesSection() {
   const carouselRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    setCertIndex(0);
     if (carouselRef.current) carouselRef.current.scrollTo({ left: 0 });
   }, [selectedItem]);
 
@@ -222,10 +221,12 @@ export default function MilestonesSection() {
                     className="card-burg exp-card"
                     role="button"
                     tabIndex={0}
-                    onClick={() => setSelectedItem(item)}
+                    aria-label={`View ${item.org} — ${item.role} certificate`}
+                    onClick={() => { setCertIndex(0); setSelectedItem(item); }}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
+                        setCertIndex(0);
                         setSelectedItem(item);
                       }
                     }}
@@ -564,6 +565,8 @@ export default function MilestonesSection() {
                             <img
                               src={cert.src}
                               alt={cert.title}
+                              loading="lazy"
+                              decoding="async"
                               style={{ width: "100%", maxHeight: "500px", objectFit: "contain", display: "block", margin: "0 auto", background: "#ffffff" }}
                             />
                           )}
