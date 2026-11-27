@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020C47" />
+      <stop offset="55%" stop-color="#011F65" />
+      <stop offset="100%" stop-color="#000521" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60B4FF" />
+      <stop offset="50%" stop-color="#2078CF" />
+      <stop offset="100%" stop-color="#0E4EB2" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#B8DBFF" />
+      <stop offset="100%" stop-color="#60B4FF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)" stroke="url(#ringGrad)" stroke-width="2.5" />
+  <text x="30" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="38" fill="url(#textGrad)">K</text>
+  <circle cx="48" cy="44" r="3.2" fill="#60B4FF" />
+</svg>
