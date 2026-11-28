@@ -1,103 +1,92 @@
-<h1 align="center">💼 Personal Portfolio</h1>
+<h1 align="center">✨ Kavipriya — Developer Portfolio</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
 <p align="center">
-  A modern, responsive, and interactive personal portfolio showcasing my skills, projects, professional journey, achievements, and certifications.
+  A modern, responsive, and interactive developer portfolio showcasing my skills, projects, experience, and journey as a Full Stack Developer.
 </p>
 
 <p align="center">
   <a href="https://kavipriya.in">🌐 Live Portfolio</a> •
-  <a href="https://www.linkedin.com/in/kavipriya-magalingam/">🔗 LinkedIn</a>
+  <a href="https://www.linkedin.com/in/kavipriya-magalingam/">🔗 LinkedIn</a> •
 </p>
 
 ---
 
 # 📖 About
 
-This portfolio was built to showcase my journey as a **Full Stack Developer**. It highlights my technical expertise, featured projects, professional experience, certifications, and achievements while providing recruiters and collaborators with an easy way to connect with me.
+This portfolio showcases my journey as a Full Stack Developer, my technical skills, featured projects, internship experience, and professional achievements.
 
-Built using modern web technologies, the portfolio focuses on clean UI design, responsive layouts, smooth interactions, and an engaging user experience.
+Designed with a modern dark aesthetic, subtle circuit-inspired animations, and elegant typography, it combines visual creativity with a clean and responsive user experience.
+
+The portfolio is built using Next.js, React, TypeScript, and Tailwind CSS, with custom SVG graphics, animations, and carefully crafted visual elements to create a distinctive developer identity.
 
 ---
 
 # ✨ Features
 
-- 🎨 Modern & Premium UI Design
-- 📱 Fully Responsive Layout
-- 🌌 Dark Navy & Blue Theme
-- 👋 Interactive Hero Section
+- 🎨 Modern & Minimal Developer Design
+- 📱 Responsive Layout
+- ⚡ Next.js App Router Architecture
 - 👩‍💻 About Me Section
-- 🛠 Technical Skills & Expertise
-- 💼 Featured Project Showcase
-- 🏆 Professional Experience & Certifications
+- 🛠 Technical Skills Showcase
+- 💼 Featured Projects
+- 🏆 Experience & Achievements
 - 📜 Resume Download
-- 📩 Contact Form Integration (Web3Forms)
-- 🔗 GitHub & LinkedIn Integration
-- ⚡ Smooth Scrolling Navigation
-- ✨ Interactive Hover Animations
-- 📱 Mobile-Friendly Navigation
-- 🔍 SEO & Social Sharing Metadata
+- 📩 Contact Section
+- 🎭 SVG-Based Visual Elements
 
 ---
 
 # 🛠 Tech Stack
 
-### Frontend
+### Core Framework & Language
 
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- JavaScript
-- CSS
+- Next.js 16.4.6
+- React 19.3.0
+- React DOM 19.3.0
+- TypeScript 5
 
-### Backend & APIs
+### Styling & UI
 
+- Tailwind CSS 4.3.3
+- Custom CSS
+- CSS Variables
+- CSS Keyframe Animations
+
+### Typography
+
+- Cormorant Garamond
+- JetBrains Mono
+- Google Fonts
+- Next.js Font Optimization (`next/font`)
+
+### Graphics & Animations
+
+- SVG Graphics
+- Animated SVG Circuit Traces
+- Custom Vector Graphics
+- Favicon (`icon.svg`)
+- Open Graph Image (`og-image.png`, 1200 × 630)
+
+### Build & Development
+
+- Webpack (`--webpack`)
 - Node.js
-- Express.js
-- FastAPI
-- REST APIs
-- JWT Authentication
-
-### Databases
-
-- MongoDB
-- PostgreSQL
-
-### AI Integration
-
-- Gemini API
-- OpenAI API
-
-### Cloud & Services
-
-- AWS
-- Cloudinary
-- Sentry
-- Web3Forms
-
-### Deployment
-
-- Vercel
-
-### Tools
-
-- Visual Studio Code
-- Git
-- GitHub
 - npm
 
+### Deployment & Version Control
 
+- Vercel
+- Git
+- GitHub
 
 ---
 
@@ -105,41 +94,25 @@ Built using modern web technologies, the portfolio focuses on clean UI design, r
 
 ## 🚀 Pathzy
 
-**AI-Powered Job Discovery Platform**
+**AI-Powered Job & Opportunity Finder**
 
-An AI-powered platform to discover relevant jobs, internships, and walk-in opportunities in one place. Integrated Gemini AI for intelligent opportunity assistance, resume uploads, keyword extraction, and personalized opportunity discovery.
+An AI-powered platform designed to help users discover relevant jobs, internships, and walk-in opportunities. Built with intelligent opportunity discovery, resume analysis, and AI-assisted career exploration.
 
-**Tech Used**
 
-- React.js
-- TypeScript
-- Tailwind CSS
-- FastAPI
-- Python
-- PostgreSQL
-- Gemini API
 
-🌐 [Live Demo](https://pathzy.kavipriya.in/) •
-
+🌐 [Live Demo](https://pathzy.kavipriya.in/)
 
 ---
 
-## 📊 Rank Pilot
+## 📊 RankPilot
 
 **AI-Powered SEO Tracking Platform**
 
-An AI-powered SEO tracking platform that monitors keyword rankings through REST APIs and generates SEO reports through an interactive dashboard.
+An SEO tracking application that monitors keyword rankings, analyzes website performance, and provides insights through an interactive dashboard with AI-powered SEO analysis.
 
-**Tech Used**
 
-- TypeScript
-- Node.js
-- MongoDB
-- Gemini API
-- REST APIs
 
-🌐 [Live Demo](https://seo.kavipriya.in/) •
-
+🌐 [Live Demo](https://seo.kavipriya.in/)
 
 ---
 
@@ -147,56 +120,49 @@ An AI-powered SEO tracking platform that monitors keyword rankings through REST 
 
 **Full-Stack Job Portal**
 
-A full-stack MERN job portal that enables employers to post job opportunities and candidates to apply. Features secure REST API endpoints and JWT-based authentication for user login and access control.
+A MERN-based job portal that connects job seekers with employment opportunities and enables recruiters to manage job postings and applications through an interactive platform.
 
-**Tech Used**
 
-- React.js
-- Node.js
-- Tailwind CSS
-- Cloudinary
-- Sentry
-- REST APIs
-- JWT Authentication
 
-🌐 [Live Demo](https://insiderjobs.kavipriya.in/) •
-
+🌐 [Live Demo](https://insiderjobs.kavipriya.in/)
 
 ---
 
+## 📝 QuizSphere
+
+**Interactive Quiz Creation & Learning Platform**
+
+A full-stack quiz application that allows users to create, explore, manage, and participate in quizzes, with features for quiz organization, searching, and tracking quiz results.
 
 
----
 ---
 
 # 📬 Contact
 
 **Kavipriya Magalingam**
 
-📧 Email
+📧 Email: [kavipriyamagalingam@gmail.com](mailto:kavipriyamagalingam@gmail.com)
 
-kavipriyamagalingam@gmail.com
+💼 LinkedIn: [Kavipriya Magalingam](https://www.linkedin.com/in/kavipriya-magalingam/
 
+🌐 Portfolio: [kavipriya.in](https://kavipriya.in)
 
-💼 LinkedIn
-
-https://www.linkedin.com/in/kavipriya-magalingam/
-
-
-📍 Location
-
-Arcot, Ranipet, India
+📍 Arcot, Ranipet, India
 
 ---
 
 # ⭐ Support
 
-If you like my work, please consider giving this repository a ⭐ on GitHub.
+If you like my work, consider giving this repository a ⭐ on GitHub.
 
 Feel free to explore my projects and connect with me!
 
 ---
 
 <p align="center">
-Made with ❤️ by <b>Kavipriya Magalingam</b>
+  Designed with creativity &nbsp;•&nbsp; Built with code &nbsp;•&nbsp; Driven by curiosity
+</p>
+
+<p align="center">
+  Made with ❤️ by <b>Kavipriya Magalingam</b>
 </p>
