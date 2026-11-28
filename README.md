@@ -1,202 +1,145 @@
-<h1 align="center">💼 Personal Portfolio</h1>
+<h1 align="center">Kavipriya — Full Stack Developer Portfolio</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="./portfolio-app/public/og-image.png" alt="Kavipriya — Full Stack Developer Portfolio Banner" width="100%" />
 </p>
 
 <p align="center">
-  A modern, responsive, and interactive personal portfolio showcasing my skills, projects, professional journey, achievements, and certifications.
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 <p align="center">
-  <a href="https://kavipriya.in">🌐 Live Portfolio</a> •
-  <a href="https://www.linkedin.com/in/kavipriya-magalingam/">🔗 LinkedIn</a>
+  Personal developer portfolio built with Next.js App Router, TypeScript, and a custom dark-navy editorial theme — showcasing my full-stack projects, technical skills, credentials, and contact channels.
+</p>
+
+<p align="center">
+  <a href="https://kavipriya.in">🌐 Live Website</a> •
+  <a href="https://www.linkedin.com/in/kavipriya-magalingam/">💼 LinkedIn</a> •
+  <a href="https://github.com/krithi30011996">🐙 GitHub</a> •
+  <a href="mailto:kavipriyamagalingam@gmail.com">📧 Email</a>
 </p>
 
 ---
 
-# 📖 About
+## 📖 Overview
 
-This portfolio was built to showcase my journey as a **Full Stack Developer**. It highlights my technical expertise, featured projects, professional experience, certifications, and achievements while providing recruiters and collaborators with an easy way to connect with me.
-
-Built using modern web technologies, the portfolio focuses on clean UI design, responsive layouts, smooth interactions, and an engaging user experience.
+This repository contains the source code for **[kavipriya.in](https://kavipriya.in)**, my personal Full Stack Developer portfolio. It is designed to present my work, engineering stack, internship experience, and certifications in a clean, responsive, and search-engine-optimized web application.
 
 ---
 
-# ✨ Features
+## ✨ Key Features
 
-- 🎨 Modern & Premium UI Design
-- 📱 Fully Responsive Layout
-- 🌌 Dark Navy & Blue Theme
-- 👋 Interactive Hero Section
-- 👩‍💻 About Me Section
-- 🛠 Technical Skills & Expertise
-- 💼 Featured Project Showcase
-- 🏆 Professional Experience & Certifications
-- 📜 Resume Download
-- 📩 Contact Form Integration (Web3Forms)
-- 🔗 GitHub & LinkedIn Integration
-- ⚡ Smooth Scrolling Navigation
-- ✨ Interactive Hover Animations
-- 📱 Mobile-Friendly Navigation
-- 🔍 SEO & Social Sharing Metadata
+- **Dark Navy & Blue Editorial Theme:** Custom CSS palette (`#000521`, `#020C47`, `#011F65`, `#0E4EB2`, `#2078CF`, `#E8F0FF`) paired with `Cormorant Garamond` and `JetBrains Mono` via `next/font/google`.
+- **Interactive Sections:** Hero, About Me, Technical Skills, Featured Projects, Credentials & Milestones (with interactive certificate previews), and Contact.
+- **Responsive Design:** Mobile-friendly navigation drawer and adaptive card layouts across desktop, tablet, and mobile viewports.
+- **Contact Form & Resume:** Integrated Web3Forms contact submission and direct PDF resume download.
+- **SEO & Social Sharing:**
+  - Canonical metadata, Open Graph, and Twitter Card tags (`1200 × 630` custom OG banner)
+  - Dynamic `sitemap.xml` and `robots.txt` via Next.js App Router conventions
+  - Valid `Person` JSON-LD structured data
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
-### Frontend
-
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- JavaScript
-- CSS
-
-### Backend & APIs
-
-- Node.js
-- Express.js
-- FastAPI
-- REST APIs
-- JWT Authentication
-
-### Databases
-
-- MongoDB
-- PostgreSQL
-
-### AI Integration
-
-- Gemini API
-- OpenAI API
-
-### Cloud & Services
-
-- AWS
-- Cloudinary
-- Sentry
-- Web3Forms
-
-### Deployment
-
-- Vercel
-
-### Tools
-
-- Visual Studio Code
-- Git
-- GitHub
-- npm
-
-
+- **Framework:** Next.js 16 (App Router)
+- **UI Library:** React 19
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4 & Custom CSS Variables
+- **Fonts:** `Cormorant Garamond` & `JetBrains Mono` (`next/font/google`)
+- **Contact Service:** Web3Forms
+- **Deployment:** Vercel (`https://kavipriya.in`)
 
 ---
 
-# 💼 Featured Projects
+## 💼 Featured Projects
 
-## 🚀 Pathzy
-
-**AI-Powered Job Discovery Platform**
-
-An AI-powered platform to discover relevant jobs, internships, and walk-in opportunities in one place. Integrated Gemini AI for intelligent opportunity assistance, resume uploads, keyword extraction, and personalized opportunity discovery.
-
-**Tech Used**
-
-- React.js
-- TypeScript
-- Tailwind CSS
-- FastAPI
-- Python
-- PostgreSQL
-- Gemini API
-
-🌐 [Live Demo](https://pathzy.kavipriya.in/) •
-
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Pathzy** | AI-powered job, internship, and walk-in discovery platform with resume upload and keyword extraction. | React.js, TypeScript, Tailwind CSS, FastAPI, Python, PostgreSQL, Gemini API | [Live](https://pathzy.kavipriya.in/) · [GitHub](https://github.com/krithi30011996/Pathzy) |
+| **Rank Pilot** | AI-powered SEO tracker monitoring keyword rankings via REST APIs with auto-generated reports. | TypeScript, Node.js, MongoDB, Gemini API | [Live](https://seo.kavipriya.in/) · [GitHub](https://github.com/krithi30011996/SEO_Rank_Tracker) |
+| **InsiderJobs** | Full-stack MERN job portal for employers and candidates with JWT authentication. | React.js, Node.js, Cloudinary, Sentry, Tailwind CSS | [Live](https://insiderjobs.kavipriya.in/) · [GitHub](https://github.com/krithi30011996/Insiderjobs) |
+| **QuizSphere** | Real-time MERN quiz platform with instant scoring and responsive UI. | React.js, Node.js, MongoDB, Express.js | [GitHub](https://github.com/krithi30011996/QuizSphere) |
 
 ---
 
-## 📊 Rank Pilot
+## 📂 Project Structure
 
-**AI-Powered SEO Tracking Platform**
-
-An AI-powered SEO tracking platform that monitors keyword rankings through REST APIs and generates SEO reports through an interactive dashboard.
-
-**Tech Used**
-
-- TypeScript
-- Node.js
-- MongoDB
-- Gemini API
-- REST APIs
-
-🌐 [Live Demo](https://seo.kavipriya.in/) •
-
-
----
-
-## 💼 InsiderJobs
-
-**Full-Stack Job Portal**
-
-A full-stack MERN job portal that enables employers to post job opportunities and candidates to apply. Features secure REST API endpoints and JWT-based authentication for user login and access control.
-
-**Tech Used**
-
-- React.js
-- Node.js
-- Tailwind CSS
-- Cloudinary
-- Sentry
-- REST APIs
-- JWT Authentication
-
-🌐 [Live Demo](https://insiderjobs.kavipriya.in/) •
-
+```text
+Myportfolio/
+├── README.md
+└── portfolio-app/
+    ├── public/
+    │   ├── og-image.png          # 1200x630 Open Graph banner
+    │   └── images/               # Portrait, project previews, certificates, resume PDF
+    └── src/
+        ├── app/
+        │   ├── globals.css       # Theme palette & animations
+        │   ├── icon.svg          # Brand favicon
+        │   ├── layout.tsx        # Root metadata, fonts, Open Graph & Twitter tags
+        │   ├── page.tsx          # Main page & Person JSON-LD structured data
+        │   ├── robots.ts         # Robots.txt route
+        │   └── sitemap.ts        # Sitemap.xml route
+        └── components/
+            ├── Navbar.tsx
+            ├── HeroSection.tsx
+            ├── AboutSection.tsx
+            ├── SkillsSection.tsx
+            ├── ProjectsSection.tsx
+            ├── MilestonesSection.tsx
+            ├── ContactSection.tsx
+            └── Footer.tsx
+```
 
 ---
 
+## 🚀 Getting Started
 
+### Prerequisites
+
+- Node.js 18+ and npm
+
+### Local Development
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/krithi30011996/Myportfolio.git
+cd Myportfolio/portfolio-app
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Scripts
+
+```bash
+npm run dev     # Start local development server
+npm run build   # Create production build
+npm run start   # Start production server
+npm run lint    # Run ESLint checks
+```
 
 ---
----
 
-# 📬 Contact
+## 📬 Contact
 
-**Kavipriya Magalingam**
-
-📧 Email
-
-kavipriyamagalingam@gmail.com
-
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/kavipriya-magalingam/
-
-
-📍 Location
-
-Arcot, Ranipet, India
-
----
-
-# ⭐ Support
-
-If you like my work, please consider giving this repository a ⭐ on GitHub.
-
-Feel free to explore my projects and connect with me!
+- **Website:** [https://kavipriya.in](https://kavipriya.in)
+- **Email:** [kavipriyamagalingam@gmail.com](mailto:kavipriyamagalingam@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kavipriya-magalingam](https://www.linkedin.com/in/kavipriya-magalingam/)
+- **GitHub:** [github.com/krithi30011996](https://github.com/krithi30011996)
+- **Location:** Arcot, Ranipet, Tamil Nadu, India
 
 ---
 
 <p align="center">
-Made with ❤️ by <b>Kavipriya Magalingam</b>
+  Made with ❤️ by <strong>Kavipriya</strong>
 </p>
