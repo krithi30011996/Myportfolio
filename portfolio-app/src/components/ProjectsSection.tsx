@@ -133,6 +133,7 @@ export default function ProjectsSection() {
               >
                 {/* Visual panel */}
                 <div
+                  className="project-visual"
                   style={{
                     order: isReversed ? 2 : 1,
                     background: project.gradient,
@@ -241,65 +242,68 @@ export default function ProjectsSection() {
 
                 {/* Content panel */}
                 <div
+                  className="project-content"
                   style={{
                     order: isReversed ? 1 : 2,
                     padding: "8px 0",
                   }}
                 >
-                  {/* Number badge */}
-                  <div
-                    style={{
-                      display: "inline-flex",
-                      alignItems: "center",
-                      gap: "8px",
-                      marginBottom: "20px",
-                    }}
-                  >
-                    <span
+                  <div className="project-header">
+                    {/* Number badge */}
+                    <div
                       style={{
-                        fontSize: "11px",
-                        letterSpacing: "0.15em",
-                        color: "var(--taupe)",
-                        textTransform: "uppercase",
-                        fontFamily: "var(--font-cormorant),Georgia,serif",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "8px",
+                        marginBottom: "20px",
                       }}
                     >
-                      {project.number} / 04
-                    </span>
-                    <span
-                      style={{
-                        display: "inline-block",
-                        width: "32px",
-                        height: "1px",
-                        background: "var(--border-card)",
-                      }}
-                    />
-                  </div>
+                      <span
+                        style={{
+                          fontSize: "11px",
+                          letterSpacing: "0.15em",
+                          color: "var(--taupe)",
+                          textTransform: "uppercase",
+                          fontFamily: "var(--font-cormorant),Georgia,serif",
+                        }}
+                      >
+                        {project.number} / 04
+                      </span>
+                      <span
+                        style={{
+                          display: "inline-block",
+                          width: "32px",
+                          height: "1px",
+                          background: "var(--border-card)",
+                        }}
+                      />
+                    </div>
 
-                  <h3
-                    style={{
-                      fontSize: "clamp(1.5rem, 2.5vw, 2.1rem)",
-                      fontWeight: 600,
-                      fontFamily: "var(--font-cormorant),Georgia,serif",
-                      letterSpacing: "0.02em",
-                      color: "var(--cream)",
-                      margin: "0 0 6px",
-                      lineHeight: 1.1,
-                    }}
-                  >
-                    {project.title}
-                  </h3>
-                  <p
-                    style={{
-                      fontSize: "13px",
-                      color: "var(--taupe)",
-                      margin: "0 0 20px",
-                      letterSpacing: "0.08em",
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    {project.subtitle}
-                  </p>
+                    <h3
+                      style={{
+                        fontSize: "clamp(1.5rem, 2.5vw, 2.1rem)",
+                        fontWeight: 600,
+                        fontFamily: "var(--font-cormorant),Georgia,serif",
+                        letterSpacing: "0.02em",
+                        color: "var(--cream)",
+                        margin: "0 0 6px",
+                        lineHeight: 1.1,
+                      }}
+                    >
+                      {project.title}
+                    </h3>
+                    <p
+                      style={{
+                        fontSize: "13px",
+                        color: "var(--taupe)",
+                        margin: "0 0 20px",
+                        letterSpacing: "0.08em",
+                        textTransform: "uppercase",
+                      }}
+                    >
+                      {project.subtitle}
+                    </p>
+                  </div>
 
                   <div
                     style={{
@@ -421,11 +425,23 @@ export default function ProjectsSection() {
           #projects { padding: 72px 0 !important; }
           #projects .section-container > div:last-child > div {
             grid-template-columns: 1fr !important;
-            gap: 24px !important;
+            gap: 16px !important;
           }
-          #projects .section-container > div:last-child > div > div {
-            order: unset !important;
+          #projects .project-content {
+            display: contents !important;
+          }
+          #projects .project-header {
+            order: 1 !important;
+          }
+          #projects .project-header p {
+            margin-bottom: 4px !important;
+          }
+          #projects .project-visual {
+            order: 2 !important;
             min-height: 220px !important;
+          }
+          #projects .project-content > *:not(.project-header) {
+            order: 3 !important;
           }
           #projects img {
             min-height: 220px !important;
